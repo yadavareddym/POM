@@ -1,0 +1,50 @@
+
+{
+  "categories": [
+    {
+      "category": "1",
+      "supplier": "Supplier-00000001854",
+      "stockName": "Laptop",
+      "unit": "LEDs",
+      "purchasingPrice": "10000",
+      "sellingPrice": "12000",
+      "notes": "Welcome"
+    },
+    {
+      "category": "2",
+      "supplier": "Supplier-00000001854",
+      "stockName": "Mouse",
+      "unit": "LEDs",
+      "purchasingPrice": "300",
+      "sellingPrice": "450",
+      "notes": "Wireless mouse"
+    },
+    {
+      "category": "3",
+      "supplier": "Supplier-00000001854",
+      "stockName": "Keyboard",
+      "unit": "LEDs",
+      "purchasingPrice": "800",
+      "sellingPrice": "1100",
+      "notes": "Mechanical keyboard"
+    },
+    {
+      "category": "4",
+      "supplier": "Supplier-00000001854",
+      "stockName": "Monitor",
+      "unit": "LEDs",
+      "purchasingPrice": "5000",
+      "sellingPrice": "6500",
+      "notes": "Full HD Monitor"
+    },
+    {
+      "category": "5",
+      "supplier": "Supplier-00000001854",
+      "stockName": "Printer",
+      "unit": "LEDs",
+      "purchasingPrice": "7000",
+      "sellingPrice": "8500",
+      "notes": "Laser Printer"
+    }
+  ]
+}

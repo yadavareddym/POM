@@ -1,0 +1,245 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: Login.spec.ts >> LoginPage
+- Location: tests\Login.spec.ts:3:1
+
+# Error details
+
+```
+Test timeout of 60000ms exceeded.
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=f7e2]:
+  - generic [ref=f7e3]:
+    - link "Stock Accounting" [ref=f7e6] [cursor=pointer]:
+      - /url: .
+    - strong [ref=f7e9]: Stock Accounting
+    - generic [ref=f7e12]:
+      - text: "User Name:"
+      - strong [ref=f7e13]: Administrator
+      - text: "|"
+      - link "Logout" [ref=f7e14] [cursor=pointer]:
+        - /url: javascript:void(0);
+  - text:                             
+  - generic [ref=f7e17]:
+    - list [ref=f7e18]:
+      - listitem [ref=f7e19]:
+        - link "Dashboard" [ref=f7e20] [cursor=pointer]:
+          - /url: dashboard.php
+      - listitem [ref=f7e21]:
+        - link "Stock Items" [ref=f7e22] [cursor=pointer]:
+          - /url: a_stock_itemslist.php?cmd=resetall
+      - listitem [ref=f7e24]:
+        - link "Suppliers" [ref=f7e25] [cursor=pointer]:
+          - /url: a_supplierslist.php
+      - listitem [ref=f7e26]:
+        - link "Purchases" [ref=f7e27] [cursor=pointer]:
+          - /url: a_purchaseslist.php?cmd=resetall
+      - listitem [ref=f7e28]:
+        - link "Customers" [ref=f7e29] [cursor=pointer]:
+          - /url: a_customerslist.php
+      - listitem [ref=f7e30]:
+        - link "Sales" [ref=f7e31] [cursor=pointer]:
+          - /url: a_saleslist.php?cmd=resetall
+      - listitem [ref=f7e32]:
+        - link "Outstandings" [ref=f7e33] [cursor=pointer]:
+          - /url: "#"
+      - listitem [ref=f7e35]:
+        - link "Administrator" [ref=f7e36] [cursor=pointer]:
+          - /url: "#"
+      - listitem [ref=f7e38]:
+        - link " Help (Categories)" [ref=f7e39] [cursor=pointer]:
+          - /url: help_categorieslist.php
+          - generic [ref=f7e40]: 
+          - text: Help (Categories)
+        - text:   
+      - listitem [ref=f7e42]:
+        - link " Settings" [ref=f7e43] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=f7e44]: 
+          - text: Settings
+        - text:          
+      - listitem [ref=f7e46]:
+        - link " Logout" [ref=f7e47] [cursor=pointer]:
+          - /url: logout.php
+          - generic [ref=f7e48]: 
+          - text: Logout
+    - list
+  - generic [ref=f7e51]:
+    - generic [ref=f7e52]:
+      - list [ref=f7e53]:
+        - listitem [ref=f7e54]:
+          - link "" [ref=f7e55] [cursor=pointer]:
+            - /url: index.php
+        - listitem [ref=f7e57]: / Suppliers
+        - link "" [ref=f7e58] [cursor=pointer]:
+          - /url: javascript:void(0);
+      - generic [ref=f7e61]:
+        - button "" [ref=f7e62] [cursor=pointer]
+        - text:       
+      - generic [ref=f7e66]:
+        - button "" [ref=f7e67] [cursor=pointer]
+        - link "" [ref=f7e69] [cursor=pointer]:
+          - /url: a_supplierslist.php?cmd=reset
+        - link "" [ref=f7e71] [cursor=pointer]:
+          - /url: a_supplierssrch.php
+      - button "" [ref=f7e75] [cursor=pointer]
+      - generic [ref=f7e79]:
+        - generic [ref=f7e80] [cursor=pointer]:
+          - radio "en" [checked]
+          - text: en
+        - generic [ref=f7e81] [cursor=pointer]:
+          - radio "id"
+          - text: id
+    - generic [ref=f7e86]:
+      - textbox "Search" [active] [ref=f7e87]: Supplier-00000002727
+      - generic [ref=f7e88]:
+        - button [ref=f7e89] [cursor=pointer]
+        - button "Search" [ref=f7e91] [cursor=pointer]
+    - generic [ref=f7e92]:
+      - generic [ref=f7e93]:
+        - generic:
+          - generic [ref=f7e94]:
+            - generic [ref=f7e95]: Page Size
+            - combobox [ref=f7e96]:
+              - option "1"
+              - option "2"
+              - option "3"
+              - option "5"
+              - option "7"
+              - option "10" [selected]
+              - option "15"
+              - option "20"
+              - option "50"
+              - option "100"
+              - option "500"
+              - option "1000"
+          - generic [ref=f7e97]: Records 1 to 1 of 1
+        - generic [ref=f7e99]:
+          - link "+" [ref=f7e102] [cursor=pointer]:
+            - /url: a_suppliersadd.php?showdetail=
+          - generic [ref=f7e105]:
+            - button "" [ref=f7e106] [cursor=pointer]
+            - text:  
+      - generic [ref=f7e111]:
+        - table [ref=f7e113]:
+          - rowgroup [ref=f7e114]:
+            - row [ref=f7e115]:
+              - cell [ref=f7e116]:
+                - table [ref=f7e117]:
+                  - rowgroup [ref=f7e118]:
+                    - row [ref=f7e119]:
+                      - columnheader [ref=f7e120]:
+                        - checkbox [ref=f7e123]
+                      - columnheader [ref=f7e124]
+                      - columnheader [ref=f7e126]
+                      - columnheader [ref=f7e128]
+                      - columnheader [ref=f7e130]
+                      - columnheader "Supplier Number" [ref=f7e132]
+                      - columnheader "Supplier Name" [ref=f7e137]
+                      - columnheader "Contact Person" [ref=f7e142]
+                      - columnheader "Phone Number" [ref=f7e147]
+                      - columnheader "Mobile Number" [ref=f7e152]
+                      - columnheader "Balance" [ref=f7e157]
+                      - columnheader "Is Stock Available?" [ref=f7e162]
+        - table [ref=f7e168]:
+          - rowgroup [ref=f7e169]:
+            - row [ref=f7e170]:
+              - cell [ref=f7e171]:
+                - checkbox [ref=f7e174]
+              - cell "" [ref=f7e175]:
+                - generic [ref=f7e177]:
+                  - generic [ref=f7e178] [cursor=pointer]: 
+                  - text:  
+              - cell [ref=f7e179]:
+                - generic [ref=f7e181]:
+                  - link "Purchase Now" [ref=f7e182] [cursor=pointer]:
+                    - /url: a_purchasesadd.php?Supplier_Number=Supplier-00000002727&showdetail=a_purchases_detail
+                  - link "" [ref=f7e184] [cursor=pointer]:
+                    - /url: a_suppliersview.php?showdetail=&Supplier_ID=2730
+                  - link "" [ref=f7e186] [cursor=pointer]:
+                    - /url: a_suppliersedit.php?showdetail=&Supplier_ID=2730
+                  - link "" [ref=f7e188] [cursor=pointer]:
+                    - /url: a_suppliersadd.php?showdetail=&Supplier_ID=2730
+              - cell [ref=f7e190]:
+                - generic [ref=f7e192]:
+                  - link "Purchases" [ref=f7e194] [cursor=pointer]:
+                    - /url: a_purchaseslist.php?showmaster=a_suppliers&fk_Supplier_Number=Supplier-00000002727
+                  - text: 
+              - cell [ref=f7e195]:
+                - generic [ref=f7e197]:
+                  - link "Stock Items" [ref=f7e199] [cursor=pointer]:
+                    - /url: a_stock_itemslist.php?showmaster=a_suppliers&fk_Supplier_Number=Supplier-00000002727
+                  - text: 
+              - cell "Supplier-00000002727" [ref=f7e200]
+              - cell "RamakrishnaReddy" [ref=f7e203]
+              - cell "RamakrishnaReddy" [ref=f7e206]
+              - cell "1234567890" [ref=f7e209]
+              - cell "9849017087" [ref=f7e212]
+              - cell "Rp 0.00" [ref=f7e215]
+              - cell "No" [ref=f7e218]
+          - rowgroup [ref=f7e221]:
+            - row [ref=f7e222]:
+              - cell [ref=f7e223]
+              - cell [ref=f7e225]
+              - cell [ref=f7e227]
+              - cell [ref=f7e229]
+              - cell [ref=f7e231]
+              - cell [ref=f7e233]
+              - cell [ref=f7e235]
+              - cell [ref=f7e237]
+              - cell [ref=f7e239]
+              - cell [ref=f7e241]
+              - cell "Rp 0.00" [ref=f7e243]:
+                - generic [ref=f7e245]:
+                  - text: ":"
+                  - generic [ref=f7e246]: Rp 0.00
+              - cell [ref=f7e247]
+      - generic [ref=f7e249]:
+        - generic:
+          - generic [ref=f7e250]:
+            - generic [ref=f7e251]: Page Size
+            - combobox [ref=f7e252]:
+              - option "1"
+              - option "2"
+              - option "3"
+              - option "5"
+              - option "7"
+              - option "10" [selected]
+              - option "15"
+              - option "20"
+              - option "50"
+              - option "100"
+              - option "500"
+              - option "1000"
+          - generic [ref=f7e253]: Records 1 to 1 of 1
+        - generic [ref=f7e255]:
+          - link "+" [ref=f7e258] [cursor=pointer]:
+            - /url: a_suppliersadd.php?showdetail=
+          - generic [ref=f7e261]:
+            - button "" [ref=f7e262] [cursor=pointer]
+            - text:  
+  - generic [ref=f7e267]:
+    - text: ©2015
+    - link "Masino Sinaga" [ref=f7e268] [cursor=pointer]:
+      - /url: http://www.ilovephpmaker.com
+    - text: . All rights reserved. |
+    - link "Terms and Conditions" [ref=f7e269] [cursor=pointer]:
+      - /url: javascript:void(0);
+    - text: "|"
+    - link "About Us" [ref=f7e270] [cursor=pointer]:
+      - /url: javascript:void(0);
+    - text: "|"
+    - link "Back to Top" [ref=f7e271] [cursor=pointer]:
+      - /url: javascript:void(0);
+    - generic [ref=f7e272]: Your session will expire in 149 seconds.
+```

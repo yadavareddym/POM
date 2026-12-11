@@ -1,0 +1,566 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: StockJsonData.spec.ts >> Pull data from JSON >> Stock JSON Electronics
+- Location: tests\StockJsonData.spec.ts:9:9
+
+# Error details
+
+```
+Test timeout of 60000ms exceeded.
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=f2e2]:
+  - generic [ref=f2e3]:
+    - link "Stock Accounting" [ref=f2e6] [cursor=pointer]:
+      - /url: .
+    - strong [ref=f2e9]: Stock Accounting
+    - generic [ref=f2e12]:
+      - text: "User Name:"
+      - strong [ref=f2e13]: Administrator
+      - text: "|"
+      - link "Logout" [ref=f2e14] [cursor=pointer]:
+        - /url: javascript:void(0);
+  - text:                             
+  - generic [ref=f2e17]:
+    - list [ref=f2e18]:
+      - listitem [ref=f2e19]:
+        - link "Dashboard" [ref=f2e20] [cursor=pointer]:
+          - /url: dashboard.php
+      - listitem [ref=f2e21]:
+        - link "Stock Items" [ref=f2e22] [cursor=pointer]:
+          - /url: a_stock_itemslist.php?cmd=resetall
+      - listitem [ref=f2e24]:
+        - link "Suppliers" [ref=f2e25] [cursor=pointer]:
+          - /url: a_supplierslist.php
+      - listitem [ref=f2e26]:
+        - link "Purchases" [ref=f2e27] [cursor=pointer]:
+          - /url: a_purchaseslist.php?cmd=resetall
+      - listitem [ref=f2e28]:
+        - link "Customers" [ref=f2e29] [cursor=pointer]:
+          - /url: a_customerslist.php
+      - listitem [ref=f2e30]:
+        - link "Sales" [ref=f2e31] [cursor=pointer]:
+          - /url: a_saleslist.php?cmd=resetall
+      - listitem [ref=f2e32]:
+        - link "Outstandings" [ref=f2e33] [cursor=pointer]:
+          - /url: "#"
+      - listitem [ref=f2e35]:
+        - link "Administrator" [ref=f2e36] [cursor=pointer]:
+          - /url: "#"
+      - listitem [ref=f2e38]:
+        - link " Help (Categories)" [ref=f2e39] [cursor=pointer]:
+          - /url: help_categorieslist.php
+          - generic [ref=f2e40]: 
+          - text: Help (Categories)
+        - text:   
+      - listitem [ref=f2e42]:
+        - link " Settings" [ref=f2e43] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=f2e44]: 
+          - text: Settings
+        - text:          
+      - listitem [ref=f2e46]:
+        - link " Logout" [ref=f2e47] [cursor=pointer]:
+          - /url: logout.php
+          - generic [ref=f2e48]: 
+          - text: Logout
+    - list
+  - generic [ref=f2e51]:
+    - generic [ref=f2e52]:
+      - list [ref=f2e53]:
+        - listitem [ref=f2e54]:
+          - link "" [ref=f2e55] [cursor=pointer]:
+            - /url: index.php
+        - listitem [ref=f2e57]: / Stock Items
+        - link "" [ref=f2e58] [cursor=pointer]:
+          - /url: javascript:void(0);
+      - generic [ref=f2e61]:
+        - button "" [ref=f2e62] [cursor=pointer]
+        - text:       
+      - generic [ref=f2e66]:
+        - button "" [ref=f2e67] [cursor=pointer]
+        - link "" [ref=f2e69] [cursor=pointer]:
+          - /url: a_stock_itemssrch.php
+      - button "" [ref=f2e73] [cursor=pointer]
+      - generic [ref=f2e77]:
+        - generic [ref=f2e78] [cursor=pointer]:
+          - radio "en" [checked]
+          - text: en
+        - generic [ref=f2e79] [cursor=pointer]:
+          - radio "id"
+          - text: id
+    - generic [ref=f2e80]:
+      - generic [ref=f2e81]:
+        - generic:
+          - generic [ref=f2e82]:
+            - generic [ref=f2e83]: Page Size
+            - combobox [ref=f2e84]:
+              - option "1"
+              - option "2"
+              - option "3"
+              - option "5"
+              - option "7"
+              - option "10" [selected]
+              - option "15"
+              - option "20"
+              - option "50"
+              - option "100"
+              - option "500"
+              - option "1000"
+          - generic [ref=f2e85]:
+            - generic [ref=f2e86]: Page
+            - generic [ref=f2e88]:
+              - generic [ref=f2e89]:
+                - generic: 
+                - generic: 
+              - textbox [ref=f2e90]: "1"
+              - generic [ref=f2e91]:
+                - link "" [ref=f2e92] [cursor=pointer]:
+                  - /url: a_stock_itemslist.php?start=11
+                - link "" [ref=f2e94] [cursor=pointer]:
+                  - /url: a_stock_itemslist.php?start=331
+            - generic [ref=f2e96]: of 34
+          - generic [ref=f2e97]: Records 1 to 10 of 333
+        - generic [ref=f2e99]:
+          - link "+" [ref=f2e102] [cursor=pointer]:
+            - /url: a_stock_itemsadd.php?showdetail=
+          - generic [ref=f2e105]:
+            - button "" [ref=f2e106] [cursor=pointer]
+            - text:  
+      - generic [ref=f2e111]:
+        - table [ref=f2e113]:
+          - rowgroup [ref=f2e114]:
+            - row [ref=f2e115]:
+              - cell [ref=f2e116]:
+                - table [ref=f2e117]:
+                  - rowgroup [ref=f2e118]:
+                    - row [ref=f2e119]:
+                      - columnheader [ref=f2e120]:
+                        - checkbox [ref=f2e123]
+                      - columnheader [ref=f2e124]
+                      - columnheader [ref=f2e126]
+                      - columnheader [ref=f2e128]
+                      - columnheader [ref=f2e130]
+                      - columnheader [ref=f2e132]
+                      - columnheader "Supplier Number" [ref=f2e134]
+                      - columnheader "Stock Number" [ref=f2e139]
+                      - columnheader "Stock Name" [ref=f2e144]
+                      - columnheader "Purchasing Price" [ref=f2e149]
+                      - columnheader "Selling Price" [ref=f2e154]
+                      - columnheader "Quantity" [ref=f2e159]
+              - cell [ref=f2e164]
+        - table [ref=f2e166]:
+          - rowgroup [ref=f2e167]:
+            - row [ref=f2e168]:
+              - cell [ref=f2e169]:
+                - checkbox [ref=f2e172]
+              - cell "" [ref=f2e173]:
+                - generic [ref=f2e175]:
+                  - generic [ref=f2e176] [cursor=pointer]: 
+                  - text:  
+              - cell [ref=f2e177]:
+                - generic [ref=f2e179]:
+                  - link "" [ref=f2e180] [cursor=pointer]:
+                    - /url: a_stock_itemsview.php?showdetail=&Stock_ID=3
+                  - link "" [ref=f2e182] [cursor=pointer]:
+                    - /url: a_stock_itemsedit.php?showdetail=&Stock_ID=3
+                  - link "" [ref=f2e184] [cursor=pointer]:
+                    - /url: a_stock_itemsadd.php?showdetail=&Stock_ID=3
+              - cell [ref=f2e186]:
+                - generic [ref=f2e188]:
+                  - link "Sales Detail 5" [ref=f2e190] [cursor=pointer]:
+                    - /url: view_sales_detailslist.php?showmaster=a_stock_items&fk_Stock_Number=Stock-000000003
+                    - text: Sales Detail
+                    - generic [ref=f2e191]: "5"
+                  - text: 
+              - cell [ref=f2e192]:
+                - generic [ref=f2e194]:
+                  - link "Purchases Detail 2" [ref=f2e196] [cursor=pointer]:
+                    - /url: view_purchases_detailslist.php?showmaster=a_stock_items&fk_Stock_Number=Stock-000000003
+                    - text: Purchases Detail
+                    - generic [ref=f2e197]: "2"
+                  - text: 
+              - cell "1." [ref=f2e198]
+              - cell "Angelina" [ref=f2e200]
+              - cell "Stock-000000003" [ref=f2e203]
+              - cell "dell" [ref=f2e206]
+              - cell "Rp 70,000.00" [ref=f2e209]
+              - cell "Rp 90,000.00" [ref=f2e212]
+              - cell "400" [ref=f2e215]
+            - row [ref=f2e218]:
+              - cell [ref=f2e219]:
+                - checkbox [ref=f2e222]
+              - cell "" [ref=f2e223]:
+                - generic [ref=f2e225]:
+                  - generic [ref=f2e226] [cursor=pointer]: 
+                  - text:  
+              - cell [ref=f2e227]:
+                - generic [ref=f2e229]:
+                  - link "" [ref=f2e230] [cursor=pointer]:
+                    - /url: a_stock_itemsview.php?showdetail=&Stock_ID=4
+                  - link "" [ref=f2e232] [cursor=pointer]:
+                    - /url: a_stock_itemsedit.php?showdetail=&Stock_ID=4
+                  - link "" [ref=f2e234] [cursor=pointer]:
+                    - /url: a_stock_itemsadd.php?showdetail=&Stock_ID=4
+              - cell [ref=f2e236]:
+                - generic [ref=f2e238]:
+                  - link "Sales Detail 32" [ref=f2e240] [cursor=pointer]:
+                    - /url: view_sales_detailslist.php?showmaster=a_stock_items&fk_Stock_Number=Stock-000000004
+                    - text: Sales Detail
+                    - generic [ref=f2e241]: "32"
+                  - text: 
+              - cell [ref=f2e242]:
+                - generic [ref=f2e244]:
+                  - link "Purchases Detail 1" [ref=f2e246] [cursor=pointer]:
+                    - /url: view_purchases_detailslist.php?showmaster=a_stock_items&fk_Stock_Number=Stock-000000004
+                    - text: Purchases Detail
+                    - generic [ref=f2e247]: "1"
+                  - text: 
+              - cell "2." [ref=f2e248]
+              - cell "Supplier-00000000003" [ref=f2e250]
+              - cell "Stock-000000004" [ref=f2e253]
+              - cell "Fourth Stock Item" [ref=f2e256]
+              - cell "Rp 200.00" [ref=f2e259]
+              - cell "Rp 250.00" [ref=f2e262]
+              - cell "49,820" [ref=f2e265]
+            - row [ref=f2e268]:
+              - cell [ref=f2e269]:
+                - checkbox [ref=f2e272]
+              - cell "" [ref=f2e273]:
+                - generic [ref=f2e275]:
+                  - generic [ref=f2e276] [cursor=pointer]: 
+                  - text:  
+              - cell [ref=f2e277]:
+                - generic [ref=f2e279]:
+                  - link "" [ref=f2e280] [cursor=pointer]:
+                    - /url: a_stock_itemsview.php?showdetail=&Stock_ID=5
+                  - link "" [ref=f2e282] [cursor=pointer]:
+                    - /url: a_stock_itemsedit.php?showdetail=&Stock_ID=5
+                  - link "" [ref=f2e284] [cursor=pointer]:
+                    - /url: a_stock_itemsadd.php?showdetail=&Stock_ID=5
+              - cell [ref=f2e286]:
+                - generic [ref=f2e288]:
+                  - link "Sales Detail 3" [ref=f2e290] [cursor=pointer]:
+                    - /url: view_sales_detailslist.php?showmaster=a_stock_items&fk_Stock_Number=Stock-000000005
+                    - text: Sales Detail
+                    - generic [ref=f2e291]: "3"
+                  - text: 
+              - cell [ref=f2e292]:
+                - generic [ref=f2e294]:
+                  - link "Purchases Detail 1" [ref=f2e296] [cursor=pointer]:
+                    - /url: view_purchases_detailslist.php?showmaster=a_stock_items&fk_Stock_Number=Stock-000000005
+                    - text: Purchases Detail
+                    - generic [ref=f2e297]: "1"
+                  - text: 
+              - cell "3." [ref=f2e298]
+              - cell "Supplier-00000000003" [ref=f2e300]
+              - cell "Stock-000000005" [ref=f2e303]
+              - cell "Fifth Stock Item" [ref=f2e306]
+              - cell "Rp 1,500.00" [ref=f2e309]
+              - cell "Rp 1,800.00" [ref=f2e312]
+              - cell "9,910" [ref=f2e315]
+            - row [ref=f2e318]:
+              - cell [ref=f2e319]:
+                - checkbox [ref=f2e322]
+              - cell "" [ref=f2e323]:
+                - generic [ref=f2e325]:
+                  - generic [ref=f2e326] [cursor=pointer]: 
+                  - text:  
+              - cell [ref=f2e327]:
+                - generic [ref=f2e329]:
+                  - link "" [ref=f2e330] [cursor=pointer]:
+                    - /url: a_stock_itemsview.php?showdetail=&Stock_ID=6
+                  - link "" [ref=f2e332] [cursor=pointer]:
+                    - /url: a_stock_itemsedit.php?showdetail=&Stock_ID=6
+                  - link "" [ref=f2e334] [cursor=pointer]:
+                    - /url: a_stock_itemsadd.php?showdetail=&Stock_ID=6
+              - cell [ref=f2e336]:
+                - generic [ref=f2e338]:
+                  - link "Sales Detail 2" [ref=f2e340] [cursor=pointer]:
+                    - /url: view_sales_detailslist.php?showmaster=a_stock_items&fk_Stock_Number=Stock-000000006
+                    - text: Sales Detail
+                    - generic [ref=f2e341]: "2"
+                  - text: 
+              - cell [ref=f2e342]:
+                - generic [ref=f2e344]:
+                  - link "Purchases Detail 1" [ref=f2e346] [cursor=pointer]:
+                    - /url: view_purchases_detailslist.php?showmaster=a_stock_items&fk_Stock_Number=Stock-000000006
+                    - text: Purchases Detail
+                    - generic [ref=f2e347]: "1"
+                  - text: 
+              - cell "4." [ref=f2e348]
+              - cell "Supplier-00000000003" [ref=f2e350]
+              - cell "Stock-000000006" [ref=f2e353]
+              - cell "Sixth Stock Item" [ref=f2e356]
+              - cell "Rp 3,000.00" [ref=f2e359]
+              - cell "Rp 3,200.00" [ref=f2e362]
+              - cell "4,968" [ref=f2e365]
+            - row [ref=f2e368]:
+              - cell [ref=f2e369]:
+                - checkbox [ref=f2e372]
+              - cell "" [ref=f2e373]:
+                - generic [ref=f2e375]:
+                  - generic [ref=f2e376] [cursor=pointer]: 
+                  - text:  
+              - cell [ref=f2e377]:
+                - generic [ref=f2e379]:
+                  - link "" [ref=f2e380] [cursor=pointer]:
+                    - /url: a_stock_itemsview.php?showdetail=&Stock_ID=7
+                  - link "" [ref=f2e382] [cursor=pointer]:
+                    - /url: a_stock_itemsedit.php?showdetail=&Stock_ID=7
+                  - link "" [ref=f2e384] [cursor=pointer]:
+                    - /url: a_stock_itemsadd.php?showdetail=&Stock_ID=7
+              - cell [ref=f2e386]:
+                - generic [ref=f2e388]:
+                  - link "Sales Detail 5" [ref=f2e390] [cursor=pointer]:
+                    - /url: view_sales_detailslist.php?showmaster=a_stock_items&fk_Stock_Number=Stock-000000007
+                    - text: Sales Detail
+                    - generic [ref=f2e391]: "5"
+                  - text: 
+              - cell [ref=f2e392]:
+                - generic [ref=f2e394]:
+                  - link "Purchases Detail 2" [ref=f2e396] [cursor=pointer]:
+                    - /url: view_purchases_detailslist.php?showmaster=a_stock_items&fk_Stock_Number=Stock-000000007
+                    - text: Purchases Detail
+                    - generic [ref=f2e397]: "2"
+                  - text: 
+              - cell "5." [ref=f2e398]
+              - cell "Supplier-00000000002" [ref=f2e400]
+              - cell "Stock-000000007" [ref=f2e403]
+              - cell "Seventh Stock Item" [ref=f2e406]
+              - cell "Rp 2,000.00" [ref=f2e409]
+              - cell "Rp 2,300.00" [ref=f2e412]
+              - cell "12,833" [ref=f2e415]
+            - row [ref=f2e418]:
+              - cell [ref=f2e419]:
+                - checkbox [ref=f2e422]
+              - cell "" [ref=f2e423]:
+                - generic [ref=f2e425]:
+                  - generic [ref=f2e426] [cursor=pointer]: 
+                  - text:  
+              - cell [ref=f2e427]:
+                - generic [ref=f2e429]:
+                  - link "" [ref=f2e430] [cursor=pointer]:
+                    - /url: a_stock_itemsview.php?showdetail=&Stock_ID=8
+                  - link "" [ref=f2e432] [cursor=pointer]:
+                    - /url: a_stock_itemsedit.php?showdetail=&Stock_ID=8
+                  - link "" [ref=f2e434] [cursor=pointer]:
+                    - /url: a_stock_itemsadd.php?showdetail=&Stock_ID=8
+              - cell [ref=f2e436]:
+                - generic [ref=f2e438]:
+                  - link "Sales Detail 3" [ref=f2e440] [cursor=pointer]:
+                    - /url: view_sales_detailslist.php?showmaster=a_stock_items&fk_Stock_Number=Stock-000000008
+                    - text: Sales Detail
+                    - generic [ref=f2e441]: "3"
+                  - text: 
+              - cell [ref=f2e442]:
+                - generic [ref=f2e444]:
+                  - link "Purchases Detail 2" [ref=f2e446] [cursor=pointer]:
+                    - /url: view_purchases_detailslist.php?showmaster=a_stock_items&fk_Stock_Number=Stock-000000008
+                    - text: Purchases Detail
+                    - generic [ref=f2e447]: "2"
+                  - text: 
+              - cell "6." [ref=f2e448]
+              - cell "Supplier-00000000002" [ref=f2e450]
+              - cell "Stock-000000008" [ref=f2e453]
+              - cell "Eighth Stock Item" [ref=f2e456]
+              - cell "Rp 5,000.00" [ref=f2e459]
+              - cell "Rp 5,800.00" [ref=f2e462]
+              - cell "5,970" [ref=f2e465]
+            - row [ref=f2e468]:
+              - cell [ref=f2e469]:
+                - checkbox [ref=f2e472]
+              - cell "" [ref=f2e473]:
+                - generic [ref=f2e475]:
+                  - generic [ref=f2e476] [cursor=pointer]: 
+                  - text:  
+              - cell [ref=f2e477]:
+                - generic [ref=f2e479]:
+                  - link "" [ref=f2e480] [cursor=pointer]:
+                    - /url: a_stock_itemsview.php?showdetail=&Stock_ID=9
+                  - link "" [ref=f2e482] [cursor=pointer]:
+                    - /url: a_stock_itemsedit.php?showdetail=&Stock_ID=9
+                  - link "" [ref=f2e484] [cursor=pointer]:
+                    - /url: a_stock_itemsadd.php?showdetail=&Stock_ID=9
+              - cell [ref=f2e486]:
+                - generic [ref=f2e488]:
+                  - link "Sales Detail 2" [ref=f2e490] [cursor=pointer]:
+                    - /url: view_sales_detailslist.php?showmaster=a_stock_items&fk_Stock_Number=Stock-000000009
+                    - text: Sales Detail
+                    - generic [ref=f2e491]: "2"
+                  - text: 
+              - cell [ref=f2e492]:
+                - generic [ref=f2e494]:
+                  - link "Purchases Detail 2" [ref=f2e496] [cursor=pointer]:
+                    - /url: view_purchases_detailslist.php?showmaster=a_stock_items&fk_Stock_Number=Stock-000000009
+                    - text: Purchases Detail
+                    - generic [ref=f2e497]: "2"
+                  - text: 
+              - cell "7." [ref=f2e498]
+              - cell "Supplier-00000000002" [ref=f2e500]
+              - cell "Stock-000000009" [ref=f2e503]
+              - cell "Ninth Stock Item" [ref=f2e506]
+              - cell "Rp 7,000.00" [ref=f2e509]
+              - cell "Rp 7,900.00" [ref=f2e512]
+              - cell "3,967" [ref=f2e515]
+            - row [ref=f2e518]:
+              - cell [ref=f2e519]:
+                - checkbox [ref=f2e522]
+              - cell "" [ref=f2e523]:
+                - generic [ref=f2e525]:
+                  - generic [ref=f2e526] [cursor=pointer]: 
+                  - text:  
+              - cell [ref=f2e527]:
+                - generic [ref=f2e529]:
+                  - link "" [ref=f2e530] [cursor=pointer]:
+                    - /url: a_stock_itemsview.php?showdetail=&Stock_ID=10
+                  - link "" [ref=f2e532] [cursor=pointer]:
+                    - /url: a_stock_itemsedit.php?showdetail=&Stock_ID=10
+                  - link "" [ref=f2e534] [cursor=pointer]:
+                    - /url: a_stock_itemsadd.php?showdetail=&Stock_ID=10
+              - cell [ref=f2e536]:
+                - generic [ref=f2e538]:
+                  - link "Sales Detail 5" [ref=f2e540] [cursor=pointer]:
+                    - /url: view_sales_detailslist.php?showmaster=a_stock_items&fk_Stock_Number=Stock-000000010
+                    - text: Sales Detail
+                    - generic [ref=f2e541]: "5"
+                  - text: 
+              - cell [ref=f2e542]:
+                - generic [ref=f2e544]:
+                  - link "Purchases Detail 1" [ref=f2e546] [cursor=pointer]:
+                    - /url: view_purchases_detailslist.php?showmaster=a_stock_items&fk_Stock_Number=Stock-000000010
+                    - text: Purchases Detail
+                    - generic [ref=f2e547]: "1"
+                  - text: 
+              - cell "8." [ref=f2e548]
+              - cell "Fourth Supplier" [ref=f2e550]
+              - cell "Stock-000000010" [ref=f2e553]
+              - cell "Tenth Stock Item" [ref=f2e556]
+              - cell "Rp 5,000.00" [ref=f2e559]
+              - cell "Rp 5,400.00" [ref=f2e562]
+              - cell "1,955" [ref=f2e565]
+            - row [ref=f2e568]:
+              - cell [ref=f2e569]:
+                - checkbox [ref=f2e572]
+              - cell "" [ref=f2e573]:
+                - generic [ref=f2e575]:
+                  - generic [ref=f2e576] [cursor=pointer]: 
+                  - text:  
+              - cell [ref=f2e577]:
+                - generic [ref=f2e579]:
+                  - link "" [ref=f2e580] [cursor=pointer]:
+                    - /url: a_stock_itemsview.php?showdetail=&Stock_ID=11
+                  - link "" [ref=f2e582] [cursor=pointer]:
+                    - /url: a_stock_itemsedit.php?showdetail=&Stock_ID=11
+                  - link "" [ref=f2e584] [cursor=pointer]:
+                    - /url: a_stock_itemsadd.php?showdetail=&Stock_ID=11
+              - cell [ref=f2e586]:
+                - generic [ref=f2e588]:
+                  - link "Sales Detail" [ref=f2e590] [cursor=pointer]:
+                    - /url: view_sales_detailslist.php?showmaster=a_stock_items&fk_Stock_Number=Stock-000000011
+                  - text: 
+              - cell [ref=f2e591]:
+                - generic [ref=f2e593]:
+                  - link "Purchases Detail" [ref=f2e595] [cursor=pointer]:
+                    - /url: view_purchases_detailslist.php?showmaster=a_stock_items&fk_Stock_Number=Stock-000000011
+                  - text: 
+              - cell "9." [ref=f2e596]
+              - cell "Akhilesh6" [ref=f2e598]
+              - cell "Stock-000000011" [ref=f2e601]
+              - cell "423432" [ref=f2e604]
+              - cell "Rp 0.00" [ref=f2e607]
+              - cell "Rp 0.00" [ref=f2e610]
+              - cell "0" [ref=f2e613]
+            - row [ref=f2e616]:
+              - cell [ref=f2e617]:
+                - checkbox [ref=f2e620]
+              - cell "" [ref=f2e621]:
+                - generic [ref=f2e623]:
+                  - generic [ref=f2e624] [cursor=pointer]: 
+                  - text:  
+              - cell [ref=f2e625]:
+                - generic [ref=f2e627]:
+                  - link "" [ref=f2e628] [cursor=pointer]:
+                    - /url: a_stock_itemsview.php?showdetail=&Stock_ID=12
+                  - link "" [ref=f2e630] [cursor=pointer]:
+                    - /url: a_stock_itemsedit.php?showdetail=&Stock_ID=12
+                  - link "" [ref=f2e632] [cursor=pointer]:
+                    - /url: a_stock_itemsadd.php?showdetail=&Stock_ID=12
+              - cell [ref=f2e634]:
+                - generic [ref=f2e636]:
+                  - link "Sales Detail" [ref=f2e638] [cursor=pointer]:
+                    - /url: view_sales_detailslist.php?showmaster=a_stock_items&fk_Stock_Number=Stock-000000012
+                  - text: 
+              - cell [ref=f2e639]:
+                - generic [ref=f2e641]:
+                  - link "Purchases Detail" [ref=f2e643] [cursor=pointer]:
+                    - /url: view_purchases_detailslist.php?showmaster=a_stock_items&fk_Stock_Number=Stock-000000012
+                  - text: 
+              - cell "10." [ref=f2e644]
+              - cell "a" [ref=f2e646]
+              - cell "Stock-000000012" [ref=f2e649]
+              - cell "Laptop" [ref=f2e652]
+              - cell "Rp 50,000.00" [ref=f2e655]
+              - cell "Rp 65,000.00" [ref=f2e658]
+              - cell "0" [ref=f2e661]
+      - generic [ref=f2e664]:
+        - generic:
+          - generic [ref=f2e665]:
+            - generic [ref=f2e666]: Page Size
+            - combobox [ref=f2e667]:
+              - option "1"
+              - option "2"
+              - option "3"
+              - option "5"
+              - option "7"
+              - option "10" [selected]
+              - option "15"
+              - option "20"
+              - option "50"
+              - option "100"
+              - option "500"
+              - option "1000"
+          - generic [ref=f2e668]:
+            - generic [ref=f2e669]: Page
+            - generic [ref=f2e671]:
+              - generic [ref=f2e672]:
+                - generic: 
+                - generic: 
+              - textbox [ref=f2e673]: "1"
+              - generic [ref=f2e674]:
+                - link "" [ref=f2e675] [cursor=pointer]:
+                  - /url: a_stock_itemslist.php?start=11
+                - link "" [ref=f2e677] [cursor=pointer]:
+                  - /url: a_stock_itemslist.php?start=331
+            - generic [ref=f2e679]: of 34
+          - generic [ref=f2e680]: Records 1 to 10 of 333
+        - generic [ref=f2e682]:
+          - link "+" [ref=f2e685] [cursor=pointer]:
+            - /url: a_stock_itemsadd.php?showdetail=
+          - generic [ref=f2e688]:
+            - button "" [ref=f2e689] [cursor=pointer]
+            - text:  
+  - generic [ref=f2e694]:
+    - text: ©2015
+    - link "Masino Sinaga" [ref=f2e695] [cursor=pointer]:
+      - /url: http://www.ilovephpmaker.com
+    - text: . All rights reserved. |
+    - link "Terms and Conditions" [ref=f2e696] [cursor=pointer]:
+      - /url: javascript:void(0);
+    - text: "|"
+    - link "About Us" [ref=f2e697] [cursor=pointer]:
+      - /url: javascript:void(0);
+    - text: "|"
+    - link "Back to Top" [ref=f2e698] [cursor=pointer]:
+      - /url: javascript:void(0);
+    - generic [ref=f2e699]: Your session will expire in 130 seconds.
+```
